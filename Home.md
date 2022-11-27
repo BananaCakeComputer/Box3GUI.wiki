@@ -1,1 +1,1 @@
-Welcome to the Box3GUI wiki!
+### [关于这个项目](https://github.com/BananaCakeComputer/Box3GUI/wiki/%E5%85%B3%E4%BA%8EBox3-GUI)
