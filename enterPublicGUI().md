@@ -1,6 +1,6 @@
 # 介绍
 
-enterPublicGUI()能让玩家进入GUI模式
+enterPublicGUI()能让玩家进入公共GUI模式
 
 # 如何使用
 
