@@ -22,4 +22,4 @@ meshID为.vb模型储存在地图的路径，可在“文件”中查找
 
 - 可使用`world.gui.publicBackground()`，也可使用`entity.gui.publicBackground()`。即玩家与世界都有执行权限
 
-- 模型大小必须为1*64*144
+- 模型大小必须为`1*64*144`
