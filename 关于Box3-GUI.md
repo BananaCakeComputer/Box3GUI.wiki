@@ -33,3 +33,15 @@ Box3Gui发行，包括以下功能：
 修复以下问题：
 
 - 无法正常删除元素
+
+### 0.0.4 - 2022/12/30
+
+修复一下问题：
+
+- 删除元素大小设置的z轴
+
+变更：
+
+- 色调显示
+
+- [安装文件](https://github.com/BananaCakeComputer/Box3GUI/blob/main/supportsetup.js)
