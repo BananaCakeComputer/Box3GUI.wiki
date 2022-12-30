@@ -15,11 +15,17 @@ button:制定的按钮
 加入判断代码
 
 `world.onTick(()=>{
+
     if(world.gui.publicOnPress('testbtn2')){
+
     //(testbtn2按下)成立?:
+
         world.say('testbtn2被按下')//在聊天中输出testbtn2被按下
+
         world.gui.publicTint('indigo')//将GUI屏幕色调改为靛蓝
+
     }
+
 })`
 
 # 注意事项
