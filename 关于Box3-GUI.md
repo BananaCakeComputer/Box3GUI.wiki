@@ -45,3 +45,7 @@ Box3Gui发行，包括以下功能：
 - 色调显示
 
 - [安装文件](https://github.com/BananaCakeComputer/Box3GUI/blob/main/supportsetup.js)
+
+### 0.0.5 - 2023/04/23
+
+修复只有在未来版本才会遇到的问题
